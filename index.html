@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Security Check</title>
+    <style>
+        body {
+            background: #111;
+            color: #0f0;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 80px;
+        }
+        #loading {
+            font-size: 22px;
+        }
+        #done {
+            display: none;
+            color: #fff;
+            margin-top: 40px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="loading">
+    ⚠️ Đang phân tích kết nối...<br><br>
+    📡 Kiểm tra bảo mật<br>
+    📥 Đang xử lý dữ liệu, dữ liệu đang bị thu thập của Kim Tuyến...<br><br>
+    ⏳ Loading...
+</div>
+
+<div id="done">
+    😆 CHỈ LÀ TROLL THÔI!<br><br>
+    ❌ Không thu thập dữ liệu<br>
+    ❌ Không theo dõi gì cả
+</div>
+
+<script>
+    setTimeout(() => {
+        document.getElementById("loading").style.display = "none";
+        document.getElementById("done").style.display = "block";
+    }, 4000);
+</script>
+
+</body>
+</html>
